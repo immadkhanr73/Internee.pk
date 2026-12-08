@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internee.pk - Virtual Internship Platform</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .theme-green { color: #38a169; }
+        .bg-theme-green { background-color: #38a169; }
+        .blob-shape { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Navigation Bar -->
+    <nav class="flex justify-between items-center px-8 py-4 bg-white shadow-sm w-full z-50 relative">
+        <div class="flex items-center gap-2">
+            <!-- Logo Placeholder (Icon + Text) -->
+            <i class="fa-solid fa-graduation-cap text-2xl theme-green"></i>
+            <div>
+                <h1 class="text-xl font-bold leading-none">Internee<span class="theme-green">.pk</span></h1>
+                <p class="text-[10px] text-gray-500 tracking-wider font-semibold uppercase">Virtual Internship Platform</p>
+            </div>
+        </div>
+        
+        <!-- Desktop Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-700">
+            <a href="#" class="hover:theme-green transition">Home</a>
+            <a href="#" class="hover:theme-green transition">Internship</a>
+            <a href="#" class="hover:theme-green transition">Graduate Program</a>
+            <a href="#" class="hover:theme-green transition">Student Ambassador</a>
+            <a href="#" class="hover:theme-green transition">Startup Journey</a>
+            <a href="#" class="hover:theme-green transition">Partner With Us</a>
+            <a href="#" class="hover:theme-green transition flex items-center gap-1">Resources <i class="fa-solid fa-chevron-down text-xs"></i></a>
+        </div>
+
+        <!-- Right Side Buttons -->
+        <div class="hidden lg:flex items-center gap-3">
+            <a href="#" class="bg-theme-green text-white px-5 py-2 rounded-full text-sm font-medium hover:bg-green-600 transition">Job Portal</a>
+            <a href="#" class="border border-gray-300 px-5 py-2 rounded-full text-sm font-medium hover:bg-gray-50 transition">Dashboard</a>
+            <div class="w-8 h-8 bg-gray-800 rounded-full flex items-center justify-center cursor-pointer ml-2">
+                <i class="fa-solid fa-user text-white text-xs"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="container mx-auto px-8 py-12 lg:py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <!-- Left Column: Typography and Calls to Action -->
+        <div class="flex flex-col gap-6">
+            <h1 class="text-5xl lg:text-7xl font-extrabold leading-[1.1] tracking-tight text-gray-900">
+                Build Skills. <br>
+                Get Experience. <br>
+                <span class="theme-green">Land Your Job.</span>
+            </h1>
+            
+            <p class="text-gray-500 max-w-md text-base leading-relaxed">
+                Stop waiting for opportunities. Start building real skills with Pakistan's largest virtual internship platform. Your dream tech career begins here.
+            </p>
+            
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap gap-4 mt-2">
+                <a href="#" class="bg-theme-green text-white px-8 py-3 rounded-full font-medium shadow-md hover:bg-green-600 transition flex items-center gap-2">
+                    Our Job Portal <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#" class="border-2 border-gray-100 bg-white text-gray-700 px-8 py-3 rounded-full font-medium hover:border-gray-200 transition">
+                    Dashboard
+                </a>
+            </div>
+
+            <!-- Features / Checkmarks -->
+            <div class="flex items-center gap-6 mt-4">
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-600">
+                    <i class="fa-regular fa-circle-check theme-green text-lg"></i> No Experience Required
+                </div>
+                <div class="flex items-center gap-2 text-sm font-medium text-gray-600">
+                    <i class="fa-regular fa-circle-check theme-green text-lg"></i> Industry-Ready Projects
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Images and Floating Cards -->
+        <div class="relative w-full h-full flex justify-center items-center mt-12 lg:mt-0">
+            <!-- Abstract Green Background Blob -->
+            <div class="absolute right-0 bottom-0 w-[85%] h-[95%] bg-theme-green blob-shape z-0"></div>
+            
+            <!-- Main Model Image (Using a high-quality professional stock placeholder) -->
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop" alt="Student with Laptop" class="relative z-10 rounded-b-full w-[75%] object-cover object-top shadow-xl">
+
+            <!-- Floating Card 1: Community (Top Left) -->
+            <div class="absolute top-10 lg:top-16 -left-4 lg:-left-12 bg-white p-3 rounded-xl shadow-xl z-20 max-w-[200px] border border-gray-50">
+                <div class="flex -space-x-2 mb-2 justify-center">
+                    <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=1" alt="Avatar">
+                    <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=2" alt="Avatar">
+                    <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=3" alt="Avatar">
+                    <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=4" alt="Avatar">
+                </div>
+                <p class="text-xs text-center text-gray-600 font-medium">Join our community of <br><span class="font-bold text-gray-900">200K+ Students</span></p>
+            </div>
+
+            <!-- Floating Card 2: Success Rate (Top Right) -->
+            <div class="absolute -top-4 lg:-top-8 -right-4 lg:-right-8 bg-white p-4 rounded-xl shadow-xl z-20 flex flex-col items-center border border-gray-50">
+                <!-- CSS Semi-circle representation -->
+                <div class="relative w-16 h-8 overflow-hidden mb-2">
+                    <div class="absolute w-16 h-16 rounded-full border-8 border-gray-200 border-t-theme-green border-r-theme-green transform -rotate-45"></div>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900">92.6 %</h3>
+                <p class="text-[10px] text-gray-500 text-center uppercase tracking-wide mt-1">Internship Rate</p>
+                <p class="text-[9px] text-gray-400 text-center">Students find internships</p>
+            </div>
+
+            <!-- Floating Card 3: Courses Finished (Bottom Left) -->
+            <div class="absolute bottom-12 lg:bottom-24 -left-6 lg:-left-16 bg-white p-4 rounded-xl shadow-xl z-20 flex items-center gap-4 border border-gray-50">
+                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-book text-theme-green text-xl"></i>
+                </div>
+                <div>
+                    <p class="text-[11px] text-gray-500">Students finished<br>courses</p>
+                    <h3 class="text-xl font-bold text-gray-900">12,000+</h3>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Fixed Chat Widget Button -->
+    <div class="fixed bottom-8 right-8 bg-theme-green w-14 h-14 rounded-full flex items-center justify-center shadow-2xl cursor-pointer hover:scale-105 transition-transform z-50">
+        <i class="fa-solid fa-headset text-white text-2xl"></i>
+    </div>
+
+</body>
+</html>
