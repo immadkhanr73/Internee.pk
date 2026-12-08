@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Task 1: Internee.pk Cloud Deployment on AWS EC2
 
 ## Overview
@@ -12,4 +11,3 @@ Deployed the Internee.pk landing page onto an AWS EC2 Free Tier instance (`t2.mi
 
 ## Live URL
 https://immad-internee-task1.duckdns.org
-EOF
